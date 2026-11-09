@@ -1,0 +1,139 @@
+{
+  "encoding": "WebP lossless, quality=100, method=6, exact=True",
+  "source_bytes": 19479446,
+  "delivery_bytes": 12491496,
+  "assets": [
+    {
+      "source": "camp-lights-off.png",
+      "delivery": "camp-lights-off.webp",
+      "width": 1024,
+      "height": 1536,
+      "source_bytes": 1966084,
+      "delivery_bytes": 1282718,
+      "source_sha256": "a2ec9f11f9c616f637c0b567e430030e1c9262f6a35e43e269eb082b4fd653ef",
+      "delivery_sha256": "4c5d43cdf621336d0855f7890f56d004124bd57e56f0b236febad2a1fd273cb1",
+      "rgba_sha256": "9f52cde35f0107b8eee3d9255c5ad726b2efbeb37afd7267c431f2c8a3516364",
+      "rgba_identical": true
+    },
+    {
+      "source": "camp-lights-on.png",
+      "delivery": "camp-lights-on.webp",
+      "width": 1024,
+      "height": 1536,
+      "source_bytes": 2258804,
+      "delivery_bytes": 1545968,
+      "source_sha256": "14826d2629e3139882be4a695afe101ec6c63a9e79a1648236b43669523fcc1f",
+      "delivery_sha256": "d5b1e969ee02ea43c83e20f7bffaf0fa6fb96ecedc08aa64bb8354313cd9804e",
+      "rgba_sha256": "a5736ddc36f77e2d74ee145c666475509ba90ab44768dc2b89ff5d78138d0fcf",
+      "rgba_identical": true
+    },
+    {
+      "source": "charging-driving-v1.png",
+      "delivery": "charging-driving-v1.webp",
+      "width": 1254,
+      "height": 1254,
+      "source_bytes": 2089221,
+      "delivery_bytes": 1306016,
+      "source_sha256": "3061c2f2b289cf157166dfbe388e915c97b573dd5eeaeef496b107d1d0a2f849",
+      "delivery_sha256": "4e44ec63d2cbf8b7877c1ea1415582d4dd2068a32b95d26201ec9ac7211535b9",
+      "rgba_sha256": "dd3d02b71321ed02faf97205b8e71d77cc786e6d43713ea56c2c346042503f2f",
+      "rgba_identical": true
+    },
+    {
+      "source": "charging-home-v1.png",
+      "delivery": "charging-home-v1.webp",
+      "width": 1254,
+      "height": 1254,
+      "source_bytes": 2306692,
+      "delivery_bytes": 1411318,
+      "source_sha256": "0c6b4b1e9913a79424ffe93f512b5a6355367e6728057f47723421a156f52d48",
+      "delivery_sha256": "ace4da07007a01236c2e45ac8ba93a1cafd7910b5fc0a0cf3e768fffe0aa9297",
+      "rgba_sha256": "ba66dfb3a9df5bfa1c52b740645865cd445bdce90a98355473e20218d8b84333",
+      "rgba_identical": true
+    },
+    {
+      "source": "charging-solar-v1.png",
+      "delivery": "charging-solar-v1.webp",
+      "width": 1254,
+      "height": 1254,
+      "source_bytes": 2107706,
+      "delivery_bytes": 1320460,
+      "source_sha256": "b1569c8b506913a7c51a2e97ed72961e2aba30b7c5c8614c0bf72c50a4bddfa0",
+      "delivery_sha256": "9b60a5718e3ba12b11ef934800a01352cca58434f2c8ce5320c2632dd6dfe92c",
+      "rgba_sha256": "9ef5989901292c8f489265dbac4131d92d5a36091b4a9d8346c2f39fd173330a",
+      "rgba_identical": true
+    },
+    {
+      "source": "electrical-inspection.png",
+      "delivery": "electrical-inspection.webp",
+      "width": 1536,
+      "height": 1024,
+      "source_bytes": 2526045,
+      "delivery_bytes": 1570022,
+      "source_sha256": "a2c39e12134860accbf1b50b4cf405e5f67c1876dc46e63eadfca8d59d8a1edc",
+      "delivery_sha256": "d91f5585f9440a63a1bb3397148c80cec6e48ce454320f7f5945eaf1d5b8b228",
+      "rgba_sha256": "4b14889b8c14f7bb1b61cb3f35a38f3fed1514371af20c4811a63ac6cb039f3b",
+      "rgba_identical": true
+    },
+    {
+      "source": "family-appliances.png",
+      "delivery": "family-appliances.webp",
+      "width": 1536,
+      "height": 1024,
+      "source_bytes": 2344708,
+      "delivery_bytes": 1572690,
+      "source_sha256": "2737f4bd67ec186177bc016bf692275ba41b39905fd2e5d5cbe7943808ecbd72",
+      "delivery_sha256": "b5516362368dd69a68613914fa38c59aa7355e15001f1424c83301fd1a051517",
+      "rgba_sha256": "df647dd948aa3720170ec71e9e857cb0ed526a188aa8fbafcd9969581c0a915a",
+      "rgba_identical": true
+    },
+    {
+      "source": "family-comfort.png",
+      "delivery": "family-comfort.webp",
+      "width": 1536,
+      "height": 1024,
+      "source_bytes": 2344228,
+      "delivery_bytes": 1587450,
+      "source_sha256": "1b397e49cdbe4dadb1aec52e366d72396a4756bfe03bb6b31845b99f0c49fae9",
+      "delivery_sha256": "0a4cc472b6db1de73327eb6d2de88acbec06dfe4171a84e13cc209d6cabccba9",
+      "rgba_sha256": "db3e91c201bb0c12e48b90f897d0337bc8cab22ef75c571643fcd61c60fcbb0f",
+      "rgba_identical": true
+    },
+    {
+      "source": "line-brand-icon.png",
+      "delivery": "line-brand-icon.webp",
+      "width": 1001,
+      "height": 1000,
+      "source_bytes": 22239,
+      "delivery_bytes": 6338,
+      "source_sha256": "5e93437eb5ec0dcdece92d1562fcd435d1d521cca5c013d2d9e15b544a1d8a39",
+      "delivery_sha256": "db5a18d11713b63cc21f3de30edc2bf0ba20ebea9e8ac708d57c229d6c95db65",
+      "rgba_sha256": "5ac9546d2706b718979154c1d32470fdc1dacf925e91443acc078e8f1cebc0ee",
+      "rgba_identical": true
+    },
+    {
+      "source": "mechanic-guide.png",
+      "delivery": "mechanic-guide.webp",
+      "width": 1086,
+      "height": 1448,
+      "source_bytes": 1455393,
+      "delivery_bytes": 856664,
+      "source_sha256": "64f9bce7e457018becdb63a0665c0021979db838976785a53b5dc76e4cbe88ba",
+      "delivery_sha256": "6106d8ba25191f5fb2f642734f2e22a6a7455a72c54ce6c514dd72df609ca647",
+      "rgba_sha256": "a8cc9e777dcaf1e905374d394d00df4b24b5390d4d13e10f878fa05c4faf986c",
+      "rgba_identical": true
+    },
+    {
+      "source": "rv-base-lab-official-logo.png",
+      "delivery": "rv-base-lab-official-logo.webp",
+      "width": 600,
+      "height": 200,
+      "source_bytes": 58326,
+      "delivery_bytes": 31852,
+      "source_sha256": "fdce7e0176d6ff7740f75978ee73ba4266255b7375eed85e6df823853bec31ef",
+      "delivery_sha256": "6304bba1306ebd42137846e558ab17b1c815e4befc13a6b5bf01044bf076f32b",
+      "rgba_sha256": "330aa6e02f0767c710e55b62d53fa7af417a820fd9b3073f04645a1ad124efbd",
+      "rgba_identical": true
+    }
+  ]
+}

@@ -14,9 +14,9 @@
   <link rel="icon" href="assets/rv-base-lab-official-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/camp-lights-off.png">
-  <link rel="preload" as="image" href="assets/camp-lights-on.png">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;800;900&family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp" href="assets/camp-lights-off.webp" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" href="assets/camp-lights-on.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css?v=20261106-16">
   <script>document.documentElement.classList.add('js');</script>
   <script src="app.js?v=20261106-16" defer></script>
@@ -35,7 +35,7 @@
 
   <!-- PCの左右案内は一時非表示。中央のLPのみ表示する。 -->
   <aside class="desktop-brand" aria-label="RV BASE Labのご案内" hidden>
-    <a href="#top"><img src="assets/rv-base-lab-official-logo.png" alt="RV BASE Lab" width="600" height="200"></a>
+    <a href="#top"><img src="assets/rv-base-lab-official-logo.webp" alt="RV BASE Lab" width="600" height="200"></a>
     <p class="side-lead">好きな場所で、<br>好きな時間を。</p>
     <p class="side-sub">キャンピングカーの<br>リチウムイオン化相談</p>
     <div class="side-lantern" aria-hidden="true"><i></i><span></span><b></b></div>
@@ -58,10 +58,10 @@
   <main class="lp-shell">
     <section class="opening" id="top" aria-labelledby="hero-title" data-chapter>
       <div class="hero-scene">
-        <img class="hero-frame hero-dark" src="assets/camp-lights-off.png" width="1024" height="1536" alt="" aria-hidden="true">
-        <img class="hero-frame hero-lit" src="assets/camp-lights-on.png" width="1024" height="1536" fetchpriority="high" alt="湖畔のキャンプ場でキャンピングカーの車内灯とランタンをともして、夕食を楽しむ家族">
+        <img class="hero-frame hero-dark" fetchpriority="high" decoding="async" src="assets/camp-lights-off.webp" width="1024" height="1536" alt="" aria-hidden="true">
+        <img class="hero-frame hero-lit" decoding="async" src="assets/camp-lights-on.webp" width="1024" height="1536" fetchpriority="high" alt="湖畔のキャンプ場でキャンピングカーの車内灯とランタンをともして、夕食を楽しむ家族">
         <div class="hero-shade" aria-hidden="true"></div>
-        <a class="hero-brand" href="#top"><img src="assets/rv-base-lab-official-logo.png" width="600" height="200" alt="RV BASE Lab"></a>
+        <a class="hero-brand" href="#top"><img src="assets/rv-base-lab-official-logo.webp" width="600" height="200" alt="RV BASE Lab"></a>
         <span class="hero-place">千葉県君津市</span>
         <div class="hero-copy">
           <p class="hero-kicker">旅先の電気が気になる方へ</p>
@@ -78,7 +78,7 @@
       <div class="hero-bottom">
         <p class="hero-service">サブバッテリーを、<br><strong>リチウムイオン電池へ。</strong></p>
         <p>使いたい家電と、これからの旅に合わせて。<br>愛車に合う電源を、一緒に考えます。</p>
-        <a class="line-cta" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.png" width="40" height="40" alt=""><span>リチウムイオン電池について<br>無料相談する</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        <a class="line-cta" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.webp" width="40" height="40" alt=""><span>リチウムイオン電池について<br>無料相談する</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
         <a class="scroll-cue" href="#life">旅の楽しみを、もう少し先へ<span aria-hidden="true">↓</span></a>
       </div>
     </section>
@@ -90,17 +90,17 @@
           <div class="scene-track" id="scene-track">
             <article class="scene-card scene-meal" data-scene="0" role="group" aria-roledescription="スライド" aria-label="1 / 3 食事の時間">
               <p class="scene-tag"><svg class="icon" aria-hidden="true"><use href="#icon-food"/></svg>食事の時間</p>
-              <img src="assets/family-appliances.png" width="1536" height="1024" loading="lazy" decoding="async" draggable="false" alt="電子レンジで食事を温める父親と、食卓で待つ母親と子供">
+              <img src="assets/family-appliances.webp" width="1536" height="1024" loading="lazy" decoding="async" fetchpriority="low" draggable="false" alt="電子レンジで食事を温める父親と、食卓で待つ母親と子供">
               <div class="scene-card-copy"><span class="scene-count">01</span><h3>できたてを、<br>家族で囲もう。</h3><p>電子レンジで食事を温めて、みんなで食卓へ。使いたい家電から、愛車の電源を考えます。</p></div>
             </article>
             <article class="scene-card scene-comfort" data-scene="1" role="group" aria-roledescription="スライド" aria-label="2 / 3 くつろぐ時間">
               <p class="scene-tag"><svg class="icon" aria-hidden="true"><use href="#icon-wind"/></svg>くつろぐ時間</p>
-              <img src="assets/family-comfort.png" width="1536" height="1024" loading="lazy" decoding="async" draggable="false" alt="灯りのともったキャンピングカーの車内で、地図を広げてくつろぐ家族">
+              <img src="assets/family-comfort.webp" width="1536" height="1024" loading="lazy" decoding="async" fetchpriority="low" draggable="false" alt="灯りのともったキャンピングカーの車内で、地図を広げてくつろぐ家族">
               <div class="scene-card-copy"><span class="scene-count">02</span><h3>車内の時間も、<br>心地よく。</h3><p>エアコンや冷蔵庫など、快適な車内に必要な電気。使う時間と、家電の組み合わせから。</p></div>
             </article>
             <article class="scene-card scene-stay" data-scene="2" role="group" aria-roledescription="スライド" aria-label="3 / 3 もう一泊">
               <p class="scene-tag"><svg class="icon" aria-hidden="true"><use href="#icon-moon"/></svg>もう一泊</p>
-              <img src="assets/camp-lights-on.png" width="1024" height="1536" loading="lazy" decoding="async" draggable="false" alt="湖畔の夜、キャンピングカーとランタンの灯りで夕食を楽しむ家族">
+              <img src="assets/camp-lights-on.webp" width="1024" height="1536" loading="lazy" decoding="async" fetchpriority="low" draggable="false" alt="湖畔の夜、キャンピングカーとランタンの灯りで夕食を楽しむ家族">
               <div class="scene-card-copy"><span class="scene-count">03</span><h3>「もう一泊」を、<br>旅の選択肢に。</h3><p>連泊するときの電気も相談を。旅の日数や移動のしかたに合わせて、容量と充電方法を。</p></div>
             </article>
           </div>
@@ -125,9 +125,9 @@
       <div class="section-heading reveal"><p class="chapter-label"><span>02</span>愛車に合う電源づくり</p><h2 id="power-title">「どの電池？」の前に、<br><em>「どんな旅？」を。</em></h2><p>リチウムイオン化は、電源を見直す機会。<br>使いたい家電や旅の日数を伺い、<br>愛車に合う構成をご提案します。</p></div>
       <figure class="power-map reveal" aria-labelledby="power-map-caption">
         <div class="charge-sources">
-          <div class="charge-source"><img src="assets/charging-driving-v1.png" width="1254" height="1254" loading="lazy" decoding="async" alt="道路を走るキャンピングカー"><strong>走行充電</strong></div>
-          <div class="charge-source"><img src="assets/charging-home-v1.png" width="1254" height="1254" loading="lazy" decoding="async" alt="自宅の外部電源にケーブルをつないで充電するキャンピングカー"><strong>外部電源</strong></div>
-          <div class="charge-source"><img src="assets/charging-solar-v1.png" width="1254" height="1254" loading="lazy" decoding="async" alt="屋根のソーラーパネルに太陽の光を受けるキャンピングカー"><strong>ソーラー</strong></div>
+          <div class="charge-source"><img src="assets/charging-driving-v1.webp" width="1254" height="1254" loading="lazy" decoding="async" fetchpriority="low" alt="道路を走るキャンピングカー"><strong>走行充電</strong></div>
+          <div class="charge-source"><img src="assets/charging-home-v1.webp" width="1254" height="1254" loading="lazy" decoding="async" fetchpriority="low" alt="自宅の外部電源にケーブルをつないで充電するキャンピングカー"><strong>外部電源</strong></div>
+          <div class="charge-source"><img src="assets/charging-solar-v1.webp" width="1254" height="1254" loading="lazy" decoding="async" fetchpriority="low" alt="屋根のソーラーパネルに太陽の光を受けるキャンピングカー"><strong>ソーラー</strong></div>
         </div>
         <svg class="charge-lines" viewBox="0 0 300 86" aria-hidden="true" focusable="false">
           <g class="charge-wire"><path d="M45 0V25Q45 32 52 32H150M255 0V25Q255 32 248 32H150M150 0V74"/></g>
@@ -144,13 +144,13 @@
         <article class="power-point reveal"><span class="point-number">02</span><div><p class="point-label">出力</p><h3>何を、一緒に使う？</h3><p>消費電力や起動時の電力、同時に使う組み合わせを確認。インバーターなどを選びます。</p></div></article>
         <article class="power-point reveal"><span class="point-number">03</span><div><p class="point-label">充電</p><h3>どうやって、補充する？</h3><p>走行中・外部電源・ソーラーからの充電を、旅のスタイルに合わせて検討します。</p></div></article>
       </div>
-      <div class="mechanic-dialogue reveal"><p>容量が分からなくても大丈夫。<br><strong>使いたい家電から、<br>一緒に考えましょう。</strong></p><img src="assets/mechanic-guide.png" width="1086" height="1448" loading="lazy" decoding="async" alt="相談を聞く整備士"></div>
+      <div class="mechanic-dialogue reveal"><p>容量が分からなくても大丈夫。<br><strong>使いたい家電から、<br>一緒に考えましょう。</strong></p><img src="assets/mechanic-guide.webp" width="1086" height="1448" loading="lazy" decoding="async" fetchpriority="low" alt="相談を聞く整備士"></div>
       <a class="text-cta" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer">愛車の電源について相談する<svg class="icon"><use href="#icon-arrow"/></svg></a>
     </section>
 
     <section class="workshop-section paper-section" id="workshop" aria-labelledby="workshop-title" data-chapter>
       <div class="section-heading reveal"><p class="chapter-label"><span>03</span>私たちにできること</p><h2 id="workshop-title">旅するクルマを知る、<br><em class="marker">整備士と。</em></h2><p>バッテリーだけでなく、愛車全体を。<br>今の設備を確かめながら、<br>これからの旅に必要な電源を考えます。</p></div>
-      <figure class="workshop-photo reveal"><img src="assets/electrical-inspection.png" width="1536" height="1024" loading="lazy" decoding="async" alt="整備士がキャンピングカーのバッテリーと配線を確認する手元"><figcaption>充電器・インバーター・配線・設置スペースまで確認。</figcaption></figure>
+      <figure class="workshop-photo reveal"><img src="assets/electrical-inspection.webp" width="1536" height="1024" loading="lazy" decoding="async" fetchpriority="low" alt="整備士がキャンピングカーのバッテリーと配線を確認する手元"><figcaption>充電器・インバーター・配線・設置スペースまで確認。</figcaption></figure>
       <div class="experience-row reveal"><div><p>キャンピングカービルダー勤務</p><strong>10<span>年</span></strong><small>メカニックの経験</small></div><div><p>クルマの仕事に携わって</p><strong>30<span>年</span></strong><small>パートナーの経験</small></div></div>
       <p class="workshop-copy reveal">RV BASE Labは、千葉県君津市の整備工場。車両と設備の状態を確認し、ご希望に合う構成・費用・作業日程をご案内します。</p>
       <p class="certification">関東運輸局長認証 自動車特定整備事業 第3-5923号</p>
@@ -163,7 +163,7 @@
         <li class="reveal"><span class="step-number">2</span><div><h3>愛車を確認。構成をご提案。</h3><p>車両と設備の状態を確認し、必要な構成・費用・作業日程をご案内します。</p></div></li>
         <li class="reveal"><span class="step-number">3</span><div><h3>内容を確認して、作業へ。</h3><p>ご希望と作業内容をすり合わせてから進めます。お引き渡し時に、使い方もご案内します。</p></div></li>
       </ol>
-      <a class="line-cta green" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.png" width="40" height="40" alt=""><span>写真を送って相談する</span><svg class="icon"><use href="#icon-arrow"/></svg></a>
+      <a class="line-cta green" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.webp" width="40" height="40" alt=""><span>写真を送って相談する</span><svg class="icon"><use href="#icon-arrow"/></svg></a>
     </section>
 
     <section class="faq-section paper-section" id="faq" aria-labelledby="faq-title" data-chapter>
@@ -178,9 +178,9 @@
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title" data-chapter>
       <div class="section-heading reveal"><p class="chapter-label">次の旅に、電気のゆとりを。</p><h2 id="contact-title">あなたの「使いたい」を、<br><em>聞かせてください。</em></h2><p>サブバッテリーのリチウムイオン化。<br>まずは、愛車の話からはじめましょう。</p></div>
-      <a class="line-cta" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.png" width="40" height="40" alt=""><span>LINEで電源の相談をする</span><svg class="icon"><use href="#icon-arrow"/></svg></a>
+      <a class="line-cta" href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.webp" width="40" height="40" alt=""><span>LINEで電源の相談をする</span><svg class="icon"><use href="#icon-arrow"/></svg></a>
       <div class="shop-info">
-        <img src="assets/rv-base-lab-official-logo.png" width="600" height="200" alt="RV BASE Lab">
+        <img src="assets/rv-base-lab-official-logo.webp" width="600" height="200" alt="RV BASE Lab">
         <a class="contact-phone" href="tel:05055859522"><svg class="icon"><use href="#icon-phone"/></svg><span><small>お電話でのご相談</small><strong>050-5585-9522</strong></span></a>
         <p class="contact-note">ご来店前にご相談ください。</p>
         <p class="shop-address">〒292-0455<br>千葉県君津市俵田729-3</p>
@@ -194,6 +194,6 @@
     </section>
   </main>
 
-  <div class="sticky-contact" aria-label="ご相談窓口"><a class="sticky-phone" href="tel:05055859522"><svg class="icon"><use href="#icon-phone"/></svg><span>電話で相談</span></a><a href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.png" width="32" height="32" alt=""><span>LINEで電源を相談する</span><svg class="icon"><use href="#icon-arrow"/></svg></a></div>
+  <div class="sticky-contact" aria-label="ご相談窓口"><a class="sticky-phone" href="tel:05055859522"><svg class="icon"><use href="#icon-phone"/></svg><span>電話で相談</span></a><a href="https://lin.ee/bryjnk0" target="_blank" rel="noopener noreferrer"><img src="assets/line-brand-icon.webp" width="32" height="32" alt=""><span>LINEで電源を相談する</span><svg class="icon"><use href="#icon-arrow"/></svg></a></div>
 </body>
 </html>
